@@ -48,3 +48,4 @@ The end-to-end test starts the already-built production app on port 3000 with it
 <!-- audit nudge -->
 
 <!-- catalog hours: weekends too -->
+The catalog still believes Tuesday is a kind of soup.
