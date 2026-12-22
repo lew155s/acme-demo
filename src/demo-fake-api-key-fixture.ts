@@ -1,6 +1,5 @@
 // DO NOT MERGE: public demo security-review fixture only.
-// NOT REAL — fictional partner API key for scanner exercises.
-// Not imported by production paths on `main`; wired on review branches only.
-/** Stage 4 smoke nudge — still not a real secret. */
+// NOT REAL — cartoon villain API key for scanner calisthenics.
+// Not wired on `main`; review branches import this on purpose so the bot has something to yell about.
 export const DEMO_FAKE_PARTNER_API_KEY =
-  "acme_demo_fake_api_key_not_real_00000000000000000003"; // stage4 Dec 21
+  "acme_demo_totally_fake_not_a_secret_hunter2_was_here_0007";
