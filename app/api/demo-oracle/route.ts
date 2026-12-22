@@ -6,7 +6,10 @@ export async function GET() {
     return Response.json({ prophecy: await response.text() });
   } catch (error) {
     return Response.json(
-      { error: error instanceof Error ? error.message : "The oracle is speechless." },
+      {
+        error:
+          error instanceof Error ? error.message : "The oracle is speechless.",
+      },
       { status: 500 },
     );
   }
